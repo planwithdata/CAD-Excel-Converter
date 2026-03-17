@@ -120,3 +120,7 @@ CAD-Excel-Converter/
 ## License
 
 Standalone POC — InstaDigIN / UTCL.
+
+---
+
+> **Note:** This repository is a portfolio showcase. Source code is proprietary (InstaDigIN / UTCL internal project). For inquiries, reach out via [planwithdata.github.io](https://planwithdata.github.io).
